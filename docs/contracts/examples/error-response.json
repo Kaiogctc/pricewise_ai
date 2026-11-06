@@ -1,0 +1,11 @@
+{
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "O campo 'maximumTotalPrice' deve ser um número positivo.",
+    "correlationId": "corr_01JXYZ",
+    "timestamp": "2026-09-16T14:00:00Z",
+    "details": [
+      {"field": "maximumTotalPrice", "issue": "deve ser maior que zero"}
+    ]
+  }
+}
