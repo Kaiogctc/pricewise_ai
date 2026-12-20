@@ -1,3 +1,4 @@
+```mermaid
 sequenceDiagram
     actor U as Usuário
     participant F as Front-end React
@@ -42,3 +43,4 @@ sequenceDiagram
     D-->>B: Resultado
     B-->>F: ComparisonResult
     F-->>U: Exibe ofertas e explicação
+```

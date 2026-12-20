@@ -1,3 +1,4 @@
+```mermaid
 flowchart LR
     USER["Pessoa: Comprador consciente"]
     PRICEWISE["Sistema: PriceWise AI"]
@@ -12,3 +13,4 @@ flowchart LR
     PRICEWISE -->|"Interpreta intenção e gera explicações"| BEDROCK
     PRICEWISE -->|"Consulta ofertas e disponibilidade"| STORES
     PRICEWISE -->|"Envia alertas de preço"| EMAIL
+```
