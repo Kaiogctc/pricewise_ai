@@ -1,0 +1,24 @@
+{
+  "sku": "A-12345",
+  "name": "Notebook Aurora 14 i5 16GB 512GB",
+  "record": {
+    "memoria": 16,
+    "ssd": 512
+  },
+  "currency": "BRL",
+  "priceCents": 449990,
+  "shippingCents": 2990,
+  "valueInstallment": {
+    "numberOfInstallments": 10,
+    "installmentValueCents": 47990,
+    "interestFree": false,
+    "installmentSubtotalCents": 479900
+  },
+  "stock": "true",
+  "termDays": "3 dias úteis",
+  "link": "https://store-a.example/product/A-12345",
+
+  "fetchedAt": "2026-09-03T18:30:00Z",
+"evidenceId": "evidence_01JXYZ"
+
+}
