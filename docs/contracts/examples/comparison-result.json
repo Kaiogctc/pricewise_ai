@@ -1,0 +1,33 @@
+
+{
+  "comparisonId":"cmp_01JXYZ",
+  "status":"COMPLETED",
+  "recommendedOffers": {
+    "lowestCashTotal":"off_001",
+    "bestInstallment":"off_002",
+    "fastestDelivery":"off_003",
+    "personalizedRecommendation":"off_002"
+  },
+  "explanation":"A Loja B foi recomendada por oferecer o melhor equilíbrio entre custo total e parcelamento.",
+  "offers": [
+    {
+      "offerId":"off_001",
+      "provider":"STORE_A"
+    },
+    {
+      "offerId":"off_002",
+      "provider":"STORE_B"
+    },
+    {
+      "offerId":"off_003",
+      "provider":"STORE_C"
+    }
+  ],
+  "warnings": [],
+  "sources": {
+    "requested":3,
+    "successful":3,
+    "failed":0
+  },
+  "checkedAt":"2026-09-03T18:30:00Z"
+}

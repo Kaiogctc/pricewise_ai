@@ -1,0 +1,27 @@
+{
+
+"offerId": "off_01JXYZ",
+"provider": "STORE_A",
+"providerProductId": "A-12345",
+"canonicalProductId": "notebook-aurora-14-i5-16-512",
+"title": "Notebook Aurora 14",
+"variant": {"ramGb": 16, "storageGb": 512},
+"currency":"BRL",
+"cashPriceCents":449990,
+"shippingPriceCents":2990,
+"totalCashPriceCents":452980,
+
+  "installment": {
+    "numberOfInstallments":10,
+    "installmentValueCents":47990,
+    "interestFree":false,
+    "installmentSubtotalCents":479900,
+    "totalInstallmentCostCents":482890
+  },
+
+"availability": "IN_STOCK",
+"estimatedDeliveryDays": 3,
+"productUrl": "https://store-a.example/product/A-12345",
+"fetchedAt": "2026-09-03T18:30:00Z",
+"evidenceId": "evidence_01JXYZ"
+}

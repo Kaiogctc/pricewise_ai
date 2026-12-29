@@ -1,0 +1,20 @@
+
+{
+  "category":"NOTEBOOK",
+  "brand":null,
+  "model":null,
+  "usageProfile":null,
+  "minimumRamGb":16,
+  "minimumStorageGb":512,
+  "minimumScreenSizeInches":null,
+  "maximumWeightGrams":null,
+  "requiresDedicatedGpu":null,
+  "maximumBudgetCents":500000,
+  "condition":"NEW",
+  "postalCode":"01310-100",
+  "paymentPreference":"INSTALLMENTS",
+  "maximumInstallments":10,
+  "requiredAttributes": [],
+  "missingInformation": [],
+  "requiresClarification":false
+}
