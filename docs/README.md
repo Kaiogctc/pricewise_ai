@@ -14,9 +14,9 @@
 | Artefato | Status |
 |---|---|
 | Product Brief | Concluído |
-| Arquitetura (contexto + sequência) | Em andamento |
-| Contratos (OpenAPI + exemplos) | Em andamento |
-| ADRs 001–004 | Pendente |
+| Arquitetura (contexto + sequência) | Concluído |
+| Contratos (OpenAPI + exemplos) | Concluído |
+| ADRs 001–004 | Concluído |
 
 # Critério de aceite da Fase 0 (Gate de conclusão)
 
